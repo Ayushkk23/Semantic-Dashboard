@@ -1,6 +1,8 @@
 # Semantic Dashboard Agent
 
-This repository builds on [Aditya Bhatt's original Semantic Dashboard Agent](https://github.com/aditya699/semantic-dashboard-agent), released under the MIT license. My additions include the evidence-backed investigation workspace, explainable anomaly detection, dashboard edit previews and history, Gemini integration, and runtime model switching. The original author and license attribution are retained.
+An analytics workbench for building personalized dashboards with a governed semantic layer,
+row-level access, and an AI agent. Explore revenue changes with evidence-backed
+investigations, preview dashboard edits, and switch between scripted and live model modes.
 
 Big companies are changing how analytics reaches people. The data goes into a warehouse,
 the data team builds a **semantic layer** on top (every metric defined once: what "net
@@ -233,5 +235,6 @@ Generated files (`server/data/`: the warehouse and the saved dashboards) are not
 
 ## License
 
-MIT. Mosaic Market and all its data are fictional; any resemblance to a real company is a
-coincidence.
+MIT. This project builds on [Aditya Bhatt's original Semantic Dashboard Agent](https://github.com/aditya699/semantic-dashboard-agent);
+the original copyright notice is retained in [LICENSE](LICENSE). Mosaic Market and all its
+data are fictional; any resemblance to a real company is a coincidence.
