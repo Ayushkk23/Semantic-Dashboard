@@ -233,8 +233,4 @@ Generated files (`server/data/`: the warehouse and the saved dashboards) are not
 - Small data on purpose (~63k orders) so it builds in seconds on a laptop.
 - Recharts 2.x is pinned (stable with React 18); npm prints a deprecation notice for it.
 
-## License
 
-MIT. This project builds on [Aditya Bhatt's original Semantic Dashboard Agent](https://github.com/aditya699/semantic-dashboard-agent);
-the original copyright notice is retained in [LICENSE](LICENSE). Mosaic Market and all its
-data are fictional; any resemblance to a real company is a coincidence.
